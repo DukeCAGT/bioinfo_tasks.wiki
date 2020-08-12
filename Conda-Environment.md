@@ -3,6 +3,10 @@
 Each user in HARDAC can have their own [Conda environment](https://conda.io/en/latest/index.html). We use lightweight Miniconda installation for Python 2.7 which can be found in:
  _/data/reddylab/software/miniconda2/bin/conda_
 
+Briefly, conda is a Python package manager that includes it's own Python and built in capabilities to create and manage virtual environments. You can think in these virtual environments as **isolated boxes** where you can install, remove and modify Python packages without affect the root Python installation. To install packages, you can use either the native "conda install _package-name_" command or pip install _package-name_ (or if you have access to the sources you can use setuptools or python setup.py install). In any case, the packages will go under your user-specific environment folder. 
+
+A **base** conda environment has been created that contains a number of libraries and tools that are commonly used. This is going to serve as the base of your environment. Given below is a step-by-step guide of how to do it. 
+
 ### Step-by-step guide:
 
 1. SSH into HARDAC using: `ssh <net-id>@hardac-login.genome.duke.edu`

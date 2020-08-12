@@ -12,5 +12,6 @@
 ### How to Set up HARDAC account
 
 * Open Terminal or Git Bash and type in the command:
+
 `ssh <net-id>@hardac-login.genome.duke.edu `
 * Enter password and you will be able to see the hardac-login prompt

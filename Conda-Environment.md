@@ -45,7 +45,7 @@ $ source /data/reddylab/software/miniconda2/bin/activate /data/reddylab/software
 5. Add the activate command to your .bashrc (Optional). This step ensured that every time you open a new shell you will be using your own python environment. Also, with that you can avoid the long absolute paths to the _conda_ and _source_ commands. 
 
 ```
-$ conda -e "source /data/reddylab/software/miniconda2/bin/activate YOURNAME" >> $HOME/.bashrc
+$ echo -e "source /data/reddylab/software/miniconda2/bin/activate YOURNAME" >> $HOME/.bashrc
 ```
 
    You can create and have multiple environments.Although you should only be able to modify your own environments, you can use other environments.

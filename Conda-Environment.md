@@ -39,7 +39,7 @@ A **base** conda environment has been created that contains a number of librarie
 4. Activate your environment: The following commands are used to activate the conda environment we created from the above step. It is important to understand that to use and modify the environment, we need to **get into it** which in conda jargon is called **Activate**. Conversely, if you want to stop using the environment you should **deactivate** it with _source deactivate_.
 
 ```
-$ source /data/reddylab/software/miniconda2/bin/activate             /data/reddylab/software/miniconda2/envs/YOURNAME
+$ source /data/reddylab/software/miniconda2/bin/activate /data/reddylab/software/miniconda2/envs/YOURNAME
 ```
 
 5. Add the activate command to your .bashrc (Optional). This step ensured that every time you open a new shell you will be using your own python environment. Also, with that you can avoid the long absolute paths to the _conda_ and _source_ commands. 

@@ -15,7 +15,7 @@
 
 * Navigate to one of the interactive nodes in HARDAC
 * Install the latest version of cwltool in your environment. Detailed documentation on how to install cwltool can be found [here]
-(https://github.com/common-workflow-language/cwltool)
+(https://github.com/common-workflow-language/cwltool). If cwltool is already installed in the conda environment, you can check if the installation works correctly using the command: `cwltool --version`
 * trimmomatic.cwl script can be run using the command: <br/>
   `cwltool trimmomatic.cwl [input-job-settings]`
 * Details about the inputs and settings can be stored in a .yml file or can be directly given in the command line. Typical input file for the trimmomatic.cwl workflow should contain the following details:

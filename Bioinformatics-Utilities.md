@@ -1,6 +1,6 @@
 Step by step guides to using various bioinformatics tools are given here. 
 
-1. Trimming reads: (paste link for the description page)
+1. Trimming reads: (https://github.com/DukeCAGT/Wiki/wiki/Trimming-reads)
 * Using the software tool Trimmomatic 
 * Using the Trimmomatic.cwl pipeline 
 

@@ -6,9 +6,12 @@
 ```
 java -jar <path to software .jar file> PE \
     -phred33 \
-    path_to_file\input_forward.fastq.gz path_to_file\input_reverse.fastq.gz \
-    path_to_file\output_forward_paired.fatsq.gz path_to_file\output_forward_unpaired.fastq.gz \
-    path_to_file\output_reverse_paired.fastq.gz path_to_file\output_reverse_unpaired.fastq.gz \
+    path_to_file\input_forward.fastq.gz \
+    path_to_file\input_reverse.fastq.gz \
+    path_to_file\output_forward_paired.fatsq.gz path_to_file \
+    output_forward_unpaired.fastq.gz \
+    path_to_file\output_reverse_paired.fastq.gz path_to_file \
+    output_reverse_unpaired.fastq.gz \
     ILLUMINACLIP: NexteraPE-PE.fa SLIDINGWINDOW:4:15 MINLEN:36
 ```
 

@@ -3,11 +3,14 @@
 * Ensure to be on one of the interactive nodes and not in the login node in HARDAC. To navigate to interactive node, use command: `srun --pty bash -i`
 * Use the command:
 
-`java -jar <path to software .jar file> PE -phred33`<br/>
-`path_to_file\input_forward.fastq.gz path_to_file\input_reverse.fastq.gz \`<br/>
-`path_to_file\output_forward_paired.fatsq.gz path_to_file\output_forward_unpaired.fastq.gz \`<br/>
-`path_to_file\output_reverse_paired.fastq.gz path_to_file\output_reverse_unpaired.fastq.gz \`<br/>
-`ILLUMINACLIP: NexteraPE-PE.fa SLIDINGWINDOW:4:15 MINLEN:36`
+```
+java -jar <path to software .jar file> PE \
+    -phred33 \
+    path_to_file\input_forward.fastq.gz path_to_file\input_reverse.fastq.gz \
+    path_to_file\output_forward_paired.fatsq.gz path_to_file\output_forward_unpaired.fastq.gz \
+    path_to_file\output_reverse_paired.fastq.gz path_to_file\output_reverse_unpaired.fastq.gz \
+    ILLUMINACLIP: NexteraPE-PE.fa SLIDINGWINDOW:4:15 MINLEN:36
+```
 
 * This command generates 4 new files in the corresponding directory - trimmed, trimmed and unpaired for both forward and reverse strands
 

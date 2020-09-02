@@ -1,10 +1,18 @@
 ### Table of Contents
 
-| # | Topic          | Description | Link                                          |   
-|---|----------------|-------------|------------------------------------------------|
-| 1 | VPN and HARDAC | Instructions on how to connect to Duke VPN and set up the HARDAC account | https://github.com/DukeCAGT/Wiki/wiki/Set-up-VPN-and-HARDAC |   
-| 2 | Conda environment | Instructions on how to set up your own Miniconda environment in HARDAC | https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment  |
-| 3 | Bioinformatics utilities | How to trim reads |            |
-|   |                          | How to align reads |           |
-|   |                          | How to QC reads | https://github.com/DukeCAGT/Wiki/wiki/QC-Reads             |
+#### Set-up tasks
+
+| # | Topic          | Link                                          |   
+|---|----------------|------------------------------------------------|
+| 1 | VPN and HARDAC | https://github.com/DukeCAGT/Wiki/wiki/Set-up-VPN-and-HARDAC |   
+| 2 | Conda environment |https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment  |
+
+
+#### Bioinformatics Utilities
+
+| # | Topic             | Link                                               |
+|---|-------------------|----------------------------------------------------|
+| 1 | How to trim reads | https://github.com/DukeCAGT/Wiki/wiki/Trimming-reads |
+| 2 | How to align reads |           |
+| 3 |How to QC reads | https://github.com/DukeCAGT/Wiki/wiki/QC-Reads |
  

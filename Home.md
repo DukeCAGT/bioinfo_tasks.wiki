@@ -8,7 +8,7 @@
 | 2 | Conda environment |https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment  |
 
 
-#### Bioinformatics Utilities
+#### Bioinformatics Utilities : https://github.com/DukeCAGT/Wiki/wiki/Bioinformatics-Utilities
 
 | # | Topic             | Link                                               |
 |---|-------------------|----------------------------------------------------|

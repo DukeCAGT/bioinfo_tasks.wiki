@@ -1,6 +1,7 @@
 ### Table of Contents
 
-| # | Topic      | Description                                                    | Link |   
-|---|------------|----------------------------------------------------------------|------|
-| 1 | Set up VPN | Instructions on how to set up VPN access in your local system  |   |   
+| # | Topic          |  Link                                                       |   
+|---|----------------|-------------------------------------------------------------|
+| 1 | VPN and HARDAC | https://github.com/DukeCAGT/Wiki/wiki/Set-up-VPN-and-HARDAC |   
+| 2 | Conda environment | 
  

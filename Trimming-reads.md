@@ -4,7 +4,7 @@
 * Use the command:
 
 ```
-java -jar <path to software .jar file> PE \
+java -jar /data/reddylab/software/trimmomatic/binary/Trimmomatic-0.32/trimmomatic-0.32.jar PE \
     -phred33 \
     path_to_file\input_forward.fastq.gz \
     path_to_file\input_reverse.fastq.gz \

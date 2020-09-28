@@ -1,6 +1,4 @@
-### Trimming reads using Trimmomatic software tool
-
-#### Introduction
+### Introduction
 
 Trimmomatic is a fast, multithreaded command line tool that is used for trimming and cropping Illumina (FASTQ) data as well as to remove adapters. Trimmomatic works with FASTQ files compressed using either 'gzip' or 'bzip2' which are identified by use of '.gz' or '.bz2' file extensions. Trimmomatic performs a variety of useful trimming tasks for Illumina paired-end and single ended data. There is a variety of trimming tasks that can be performed using trimmomatic, where the selection of the steps and the associated parameters are entered on the command line. Different trimming steps available are:
 
@@ -18,7 +16,7 @@ Trimmomatic is a fast, multithreaded command line tool that is used for trimming
 
 More explanations on the different parameters and the use of the tool can be found in the [trimmomatic user manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
-#### How to use trimmomatic in the command line
+### Trimming reads using Trimmomatic software tool
 
 * Ensure to be on one of the interactive nodes and not in the login node in HARDAC. To navigate to interactive node, use command: `srun --pty bash -i`
 * Use the command:

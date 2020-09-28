@@ -1,5 +1,25 @@
 ### Trimming reads using Trimmomatic software tool
 
+#### Introduction
+
+Trimmomatic is a fast, multithreaded command line tool that is used for trimming and cropping Illumina (FASTQ) data as well as to remove adapters. Trimmomatic works with FASTQ files compressed using either 'gzip' or 'bzip2' which are identified by use of '.gz' or '.bz2' file extensions. Trimmomatic performs a variety of useful trimming tasks for Illumina paired-end and single ended data. There is a variety of trimming tasks that can be performed using trimmomatic, where the selection of the steps and the associated parameters are entered on the command line. Different trimming steps available are:
+
+* ILLUMINACLIP: Cut adapter and other Illumina-specific sequences from the read
+* SLIDINGWINDOW: Performs a sliding window trimming approach. This starts scanning at the 5' end and clips the reads once the average quality within the window falls below a threshold
+* MAXINFO: An adaptive quality trimmer which balances read length ad error rate to maximize the value of each read
+* LEADING: Cut bases off the start of a read, if below a threshold quality
+* TRAILING: Cut bases off the end of a read, if below a threshold quality
+* CROP: Cut the read to a specified length by removing bases from the end
+* HEADCROP: Cut the specified number of bases from the start of the read
+* MINLEN: Drop the read if it is below a specified length
+* AVGQUAL: Drop the read if the average quality is below the specified level
+* TOPHRED33: Convert quality scores to Phred-33
+* TOPHRED64: Convert quality scores to Phred-64
+
+More explanations on the different parameters and the use of the tool can be found in the [trimmomatic user manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
+
+#### How to use trimmomatic in the command line
+
 * Ensure to be on one of the interactive nodes and not in the login node in HARDAC. To navigate to interactive node, use command: `srun --pty bash -i`
 * Use the command:
 
@@ -15,7 +35,8 @@ java -jar /data/reddylab/software/trimmomatic/binary/Trimmomatic-0.32/trimmomati
     ILLUMINACLIP: NexteraPE-PE.fa SLIDINGWINDOW:4:15 MINLEN:36
 ```
 
-* This command generates 4 new files in the corresponding directory - trimmed, trimmed and unpaired for both forward and reverse strands
+* This command generates 4 new files in the corresponding directory - trimmed, paired
+ and unpaired for both forward and reverse strands
 
 ### Trimming reads using trimmomatic.cwl pipeline
 

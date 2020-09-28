@@ -14,7 +14,7 @@ Trimmomatic is a fast, multithreaded command line tool that is used for trimming
 * TOPHRED33: Convert quality scores to Phred-33
 * TOPHRED64: Convert quality scores to Phred-64
 
-More explanations on the different parameters and the use of the tool can be found in the [trimmomatic user manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
+More explanations on the different parameters and the use of the tool can be found in the [trimmomatic user manual](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf).
 
 ### Trimming reads using Trimmomatic software tool
 

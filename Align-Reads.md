@@ -1,4 +1,4 @@
-Bowtie2 is an ultrafast and memory-efficient tool for aligning sequencing reads to long reference sequences.
+Bowtie2 is an ultrafast and memory-efficient tool for aligning sequencing reads to long reference sequences. 
 
 #### Align reads using the tool Bowtie2
 
@@ -13,3 +13,5 @@ If the index file for the reference genome isn't present in the directory, index
 `bowtie2-build /path/to/reference_genome_file.fasta /path/to/reference_genome_file.fasta.index`
 
 The **bowtie2-build** command generally outputs 6 files: reference_genome_file.1.bt2, reference_genome_file.2.bt2, reference_genome_file.3.bt2, reference_genome_file.4.bt2, reference_genome_file.rev.1.bt2, reference_genome_file.rev.2.bt2
+
+More details and explanations for various parameters and usage can be found in the [Bowtie2 manual](http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml)

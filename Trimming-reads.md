@@ -35,7 +35,7 @@ java -jar /data/reddylab/software/trimmomatic/binary/Trimmomatic-0.32/trimmomati
  and unpaired for both forward and reverse strands
 
 * The different arguments for this command are:
-  * java -jar - which calls the java interpreter as Trimmomatic is coded in Java and /data/reddylab/software/trimmomatic/binary/Trimmomatic-0.32/trimmomatic-0.32.jar indicates the path to the .jar file in HARDAC
+  * java -jar - which calls the java interpreter as Trimmomatic is coded in Java and _/data/reddylab/software/trimmomatic/binary/Trimmomatic-0.32/trimmomatic-0.32.jar_ indicates the path to the .jar file in HARDAC
   * PE indicates that the sequencing is Paired-end. It can be SE if it the sequencing is Single-ended
   * ILLUMINACLIP uses the NexteraPE-PE.fa which is the fasta file's name that contain the adapters sequence
   * SLIDINGWINDOW:4:15 scans the reads in a 4 base window and if the mean quality drops under 15, the read is trimmed

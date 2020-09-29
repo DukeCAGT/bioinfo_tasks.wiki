@@ -75,3 +75,5 @@ input_adapters_file:
 
 trimmomatic_jar_path: <PATH/TO/trimmomatic.jar>
 ```
+
+Examples for both usage of trimmomatic can be found in the [TrimReads section](https://github.com/DukeCAGT/bioinfo_tasks/tree/master/Scripts/TrimReads)

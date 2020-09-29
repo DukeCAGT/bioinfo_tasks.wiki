@@ -46,26 +46,32 @@ The values of the parameters are specific to the example given above. It will ch
 ### Trimming reads using trimmomatic.cwl pipeline
 
 * Navigate to one of the interactive nodes in HARDAC
-* Install the latest version of cwltool in your environment. Steps on how to install cwltool can be found in the [documentation](https://github.com/common-workflow-language/cwltool). If cwltool is already installed in the conda environment, you can check if the installation works correctly using the command: `cwltool --version`
+* A working instance of `cwltool` is needed. Do one of the following:
+    * Use the `cwltool` found in the `cwl10` conda environment:
+    ```
+    $ source /data/reddylab/software/miniconda2/bin/activate cwl10
+    ``` 
+    * Install the latest version of cwltool in your environment. Steps on how to install cwltool can be found in the [documentation](https://github.com/common-workflow-language/cwltool). If cwltool is already installed in the conda environment, you can check if the installation works correctly using the command: `cwltool --version`
 * trimmomatic.cwl script can be run using the command: <br/>
   `cwltool trimmomatic.cwl [input-job-settings]`
 * Details about the inputs and settings can be stored in a .yml file or can be directly given in the command line. Typical input file for the trimmomatic.cwl workflow should contain the following details:
-> phred: {} \
-> headcrop: \
-> end_mode: {SE or PE} \
-> input_read1_fastq_file: 
-> > class: File \
-> > path: path/to/first_fastq_input_file 
->
-> minlen: \
-> input_read2_fastq_file: 
-> > class: File \
-> > path: path/to/second_fastq_input_file 
->
-> sliding window: \
-> illuminaclip: \
-> input_adapters_file: 
-> > class: File \
-> > path: path/to/adapters_file 
->
-> trimmomatic_jar_path: path/to/.jar file
+```
+phred: 33
+trailing: 1
+end_mode: {SE or PE}
+input_read1_fastq_file: 
+    class: File
+    path: <PATH/TO/first_fastq_input_file.R1.fastq> 
+
+input_read2_fastq_file: 
+    class: File
+    path: <PATH/TO/first_fastq_input_file.R2.fastq>
+sliding_window: 4:15
+minlen: 15
+illuminaclip: 2:30:15
+input_adapters_file: 
+    class: File
+    path: path/to/adapters_file 
+
+trimmomatic_jar_path: <PATH/TO/trimmomatic.jar>
+```

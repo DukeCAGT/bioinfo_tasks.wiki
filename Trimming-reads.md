@@ -24,12 +24,10 @@ More explanations on the different parameters and the use of the tool can be fou
 ```
 java -jar /data/reddylab/software/trimmomatic/binary/Trimmomatic-0.32/trimmomatic-0.32.jar PE \
     -phred33 \
-    path_to_file\input_forward.fastq.gz \
-    path_to_file\input_reverse.fastq.gz \
-    path_to_file\output_forward_paired.fatsq.gz path_to_file \
-    output_forward_unpaired.fastq.gz \
-    path_to_file\output_reverse_paired.fastq.gz path_to_file \
-    output_reverse_unpaired.fastq.gz \
+    /path_to_file/input_forward.fastq.gz \
+    /path_to_file/input_reverse.fastq.gz \
+    /path_to_file/output_forward_paired.fastq.gz /path_to_file/output_forward_unpaired.fastq.gz \
+    /path_to_file/output_reverse_paired.fastq.gz /path_to_file/output_reverse_unpaired.fastq.gz \
     ILLUMINACLIP: NexteraPE-PE.fa SLIDINGWINDOW:4:15 MINLEN:36
 ```
 

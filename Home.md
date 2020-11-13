@@ -14,5 +14,7 @@
 |---|-------------------|----------------------------------------------------|
 | 1 | How to trim reads | https://github.com/DukeCAGT/Wiki/wiki/Trimming-reads |
 | 2 | How to align reads | https://github.com/DukeCAGT/Wiki/wiki/Align-Reads |
-| 3 |How to QC reads | https://github.com/DukeCAGT/Wiki/wiki/QC-Reads |
+| 3 | How to QC reads | https://github.com/DukeCAGT/Wiki/wiki/QC-Reads |
+| 4 | Dual-indexing demultiplexing |                                          |
+
  

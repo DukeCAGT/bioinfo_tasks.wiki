@@ -14,9 +14,7 @@ A **base** conda environment has been created that contains a number of librarie
 2. Create a conda configuration file '.condarc' in your $HOME directory. This is to avoid the occurrence of error due to lack of enough space when you attempt to download your initial packages in your $HOME directory using the command:
 
    ```
-   $ cat $HOME/.condarc
-      pkgs_dirs:
-          - /data/reddylab/reddytest/tmp
+   $ cat $HOME/.condarc pkgs_dirs: - /data/reddylab/reddytest/tmp
    ```
 
 3. Create your own conda environment cloning the **base** environment:

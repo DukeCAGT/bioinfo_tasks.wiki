@@ -5,7 +5,7 @@
 | # | Topic          | Link                                          |   
 |---|----------------|------------------------------------------------|
 | 1 | VPN | https://github.com/DukeCAGT/bioinfo_tasks/wiki/Set-up-VPN |  
-| 2 | HARDAC | |
+| 2 | HARDAC | https://github.com/DukeCAGT/bioinfo_tasks/wiki/Set-up-HARDAC |
 | 3 | JupyterHub | | 
 | 4 | Conda environment |https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment  |
 

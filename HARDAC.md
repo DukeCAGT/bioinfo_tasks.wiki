@@ -1,3 +1,5 @@
+## How to set up HARDAC
+
 * Open Terminal or Git Bash and type in the command:
 
   `ssh <net-id>@hardac-login.genome.duke.edu `

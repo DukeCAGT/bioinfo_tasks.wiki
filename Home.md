@@ -4,8 +4,10 @@
 
 | # | Topic          | Link                                          |   
 |---|----------------|------------------------------------------------|
-| 1 | VPN, HARDAC and JupyterHub | https://github.com/DukeCAGT/bioinfo_tasks/wiki/VPN,-HARDAC-and-JupyterHub |   
-| 2 | Conda environment |https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment  |
+| 1 | VPN | https://github.com/DukeCAGT/bioinfo_tasks/wiki/VPN|  
+| 2 | HARDAC | |
+| 3 | JupyterHub | | 
+| 4 | Conda environment |https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment  |
 
 
 #### Bioinformatics Utilities

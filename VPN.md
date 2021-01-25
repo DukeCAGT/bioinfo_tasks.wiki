@@ -1,4 +1,4 @@
-
+## How to set up VPN
 
 * Use https://software.duke.edu/software-search to search for Cisco AnyConnect Mobility Secure. You will have to login with your credentials to access this website
 * Download and install the software

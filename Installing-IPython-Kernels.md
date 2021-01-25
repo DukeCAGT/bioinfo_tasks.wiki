@@ -1,0 +1,1 @@
+How to install python/R kernel from a conda environment

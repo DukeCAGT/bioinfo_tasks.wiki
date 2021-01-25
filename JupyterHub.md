@@ -6,6 +6,7 @@
 
 * If you are logging in to Jupyterhub for the first time, it is necessary to symlink the lab directory to a folder in your home directory in HARDAC for it to appear in Jupyterhub folders. This can be done using the command:
  
+***
 `ln -s /data/reddylab reddylab_data` 
 
 * The above step ensures that all directories in **_/data/reddylab/_** are available in the **_reddylab_data_** folder in Jupyterhub

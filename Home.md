@@ -8,7 +8,7 @@
 | 2 | HARDAC | https://github.com/DukeCAGT/bioinfo_tasks/wiki/HARDAC |
 | 3 | JupyterHub | https://github.com/DukeCAGT/bioinfo_tasks/wiki/JupyterHub | 
 | 4 | Conda environment |https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment |
-| 5 | IPython Kernels | |
+| 5 | IPython Kernels | https://github.com/DukeCAGT/bioinfo_tasks/wiki/Installing-IPython-Kernels |
 
 
 #### Bioinformatics Utilities

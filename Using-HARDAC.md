@@ -1,4 +1,4 @@
-### How to login to HARDAC (**H**igh-throughput **A**pplied **R**esearch **D**ata **A**nalysis **C**luster) 
+### How to login to HARDAC (High-throughput **A**pplied **R**esearch **D**ata **A**nalysis **C**luster) 
 
 * The login node for HARDAC is hardac-login.genome.duke.edu. It is possible to ssh directly if your computer is on DHTS network by:
     - Open Terminal or Git Bash and type in the command:

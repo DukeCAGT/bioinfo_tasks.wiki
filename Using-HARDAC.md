@@ -7,7 +7,7 @@
 
     - Enter password and you will be able to see the hardac-login prompt
 
-* If you are not on a DHTS network, then the preferred way is to [connect to VPN](https://github.com/DukeCAGT/bioinfo_tasks/wiki/VPN)and then follow the above steps. 
+* If you are not on a DHTS network, then the preferred way is to [connect to VPN](https://github.com/DukeCAGT/bioinfo_tasks/wiki/VPN) and then follow the above steps. 
 _(If you cannot log on to hardac-login.genome.duke.edu, please contact gcb-help@duke.edu and ask for access to HARDAC.)_
 
 * The login node can be used to make, remove or access different directories, but make sure to navigate to one of the interactive nodes for running any job. This can be done using the command: `srun --pty bash -i`

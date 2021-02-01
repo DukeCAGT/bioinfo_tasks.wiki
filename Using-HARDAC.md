@@ -25,7 +25,27 @@ _(If you cannot log on to hardac-login.genome.duke.edu, please contact gcb-help@
 #### Transfer file into HARDAC
 
 * To push a single file from your local system to HARDAC: 
-_(Assuming the example netid abc123 and the file is transferred to **myFolder** in **reddylab**, following is to be run on the terminal)_
+_(Assuming the example netid abc123 and **myFile.txt** is transferred from **/Users/abc123/Documents** folder in local to **myFolder** in **reddylab**, following is to be run on your **local terminal**)_
 
-    `scp myfile.txt abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder`
+    `scp myFile.txt abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder`
+
+* To push an entire directory from your local system to HARDAC:
+
+   `scp -r path/to/myDirectory abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder`
+
+
+#### Transfer file from HARDAC to local
+
+* To pull a single file from HARDAC into your local:
+_(Assuming the example netid abc123 and **myFile.txt** is transferred from **myFolder** in **reddylab** to **/Users/abc123/Documents** folder in your local system, following is to be run on your **HARDAC terminal**)_
+
+    `scp abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder/myFile.txt /Users/abc123/Documents`
+    
+    `scp abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder/myFile.txt .`
+_(This will transfer the file into the current working directory in your local machine)_
+
+* To pull an entire directory from HARDAC into your local _(myFolder directory from HARDAC into Documents in local)_:
+  
+    `scp -r abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder /Users/abc123/Documents`
+
 

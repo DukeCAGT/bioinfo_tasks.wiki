@@ -1,5 +1,3 @@
-### Contents
-
 #### Set-up tasks
 
 * [Set-up VPN](https://github.com/DukeCAGT/bioinfo_tasks/wiki/VPN)

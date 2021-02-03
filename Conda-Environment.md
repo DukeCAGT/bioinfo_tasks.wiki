@@ -7,7 +7,7 @@ Briefly, conda is a Python package manager that includes it's own Python and bui
 
 A **base** conda environment has been created that contains a number of libraries and tools that are commonly used. This is going to serve as the base of your environment. Given below is a step-by-step guide of how to do it. 
 
-**NOTE:** All of the below given steps are for creating a Python2 conda environment (hence miniconda2). To create Python3 conda environment, change **`/data/reddylab/software/miniconda2/bin/conda`** path to **`/data/reddylab/software/miniconda3/bin/conda`** in all steps where the former path is used. 
+**NOTE:** All of the below given steps are for creating a Python2 conda environment (hence miniconda2). To create Python3 conda environment, change **`/data/reddylab/software/miniconda2/bin/conda`** path to **`/data/reddylab/software/miniconda3/bin/conda`** in all steps where the former path is used.
 
 ### Step-by-step guide:
 

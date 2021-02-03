@@ -1,1 +1,1 @@
-Welcome to the bioinfo_tasks wiki!
+Welcome to the wiki! Navigate to [Contents]()

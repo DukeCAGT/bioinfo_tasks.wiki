@@ -4,7 +4,7 @@ The available nodes in HARDAC can roughly fall into 4 categories:
 1. **Login node**: This is the node that you ssh into for logging into the cluster. It can be used for making, accessing or removing directories/files in the cluster. (More information of [How to login](#how-to-login-to-hardac) in the next section)
 2. **Interactive node**: It is necessary to navigate to an interactive node to run any job in HARDAC. **Slurm** is used as the job scheduler in HARDAC (Tutorials for slurm commands can be found [here](https://slurm.schedmd.com/tutorials.html)). Navigating to an interactive node can be done using the command: `srun --pty bash -i`. 
 3. **Transfer node**: The HARDAC cluster hosts a dedicated transfer node, _hardac-xfer.genome.duke.edu_ that mounts a number of storage volumes under the /nfs directory. Utilities like cp or rsync can be used to transfer data between these network storage volumes and HARDAC's GPFS scratch storage. (Navigate to [How to move data to or from HARDAC](#how-to-move-data-to-or-from-hardac) section for a step-by-step guide of transferring data) 
-4. **Trackhub**: GCB has created a server dedicated to hosting genome browser tracks, _trackhub.genome.duke.edu_. (Navigate to [GCB UCSC trackhub server page]() for more info)
+4. **Trackhub**: GCB has created a server dedicated to hosting genome browser tracks, _trackhub.genome.duke.edu_. (Navigate to [GCB UCSC trackhub server page](https://github.com/DukeCAGT/bioinfo_tasks/wiki/Trackhub-server) for more info)
 
 ### How to login to HARDAC 
 

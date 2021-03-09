@@ -15,7 +15,7 @@ The trackhub server was created by GCB in Spring 2016 for hosting UCSC genome br
 
 *  You can navigate to your labspace using `cd /nfs/trackhub/reddylab/` and create a new directory (myDirectory) for transferring files to be visualized in UCSC or IGV.
 
-* To upload files to the server, first exit the trackhub serve r and log onto hardac-xfer. from there, you can transfer the required files to the trackhub server node by:
+* To upload files to the server, first exit the trackhub server and log onto hardac-xfer. from there, you can transfer the required files to the trackhub server node by:
 
     ` scp myFile.bw abc123@trackhub.genome.duke.edu:/nfs/trackhub/reddylab/myDirectory `
 

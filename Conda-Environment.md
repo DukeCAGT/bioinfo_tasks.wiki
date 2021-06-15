@@ -7,7 +7,7 @@ Briefly, conda is a Python package manager that includes it's own Python and bui
 
 A **base** conda environment has been created that contains a number of libraries and tools that are commonly used. This is going to serve as the base of your environment. Given below is a step-by-step guide of how to do it. 
 
-**NOTE:** All of the below given steps are for creating a Python2 conda environment (hence miniconda2). To create Python3 conda environment, change **`/data/reddylab/software/miniconda2/bin/conda`** path to **`/data/reddylab/software/miniconda3/bin/conda`** in all steps where the former path is used.
+**NOTE:** All of the below given steps are for creating a Python3 conda environment (hence miniconda3). To create Python2 conda environment, change **`/data/reddylab/software/miniconda3/bin/conda`** path to **`/data/reddylab/software/miniconda2/bin/conda`** in all steps where the former path is used.
 
 ### Step-by-step guide:
 
@@ -22,30 +22,30 @@ A **base** conda environment has been created that contains a number of librarie
 3. Create your own conda environment cloning the **base** environment:
 
    ```
-   /data/reddylab/software/miniconda2/bin/conda create --prefix
-   /data/reddylab/software/miniconda2/envs/YOURNAME --clone base
+   /data/reddylab/software/miniconda3/bin/conda create --prefix
+   /data/reddylab/software/miniconda3/envs/YOURNAME --clone base
    ```
 
    During the installation, you should see something like:
 
     ```
-    Source: /data/reddylab/software/miniconda2/envs/base
-    Destination: /data/reddylab/software/miniconda2/envs/YOURNAME
+    Source: /data/reddylab/software/miniconda3/envs/base
+    Destination: /data/reddylab/software/miniconda3/envs/YOURNAME
     ```
 
    This will create a conda environment called **YOURNAME** under the common path  
-   _/data/reddylab/software/miniconda2/envs/_. 
+   _/data/reddylab/software/miniconda3/envs/_. 
 
 4. Activate your environment: The following commands are used to activate the conda environment we created from the above step. It is important to understand that to use and modify the environment, we need to **get into it** which in conda jargon is called **Activate**. Conversely, if you want to stop using the environment you should **deactivate** it with _source deactivate_.
 
 ```
-$ source /data/reddylab/software/miniconda2/bin/activate /data/reddylab/software/miniconda2/envs/YOURNAME
+$ source /data/reddylab/software/miniconda3/bin/activate /data/reddylab/software/miniconda3/envs/YOURNAME
 ```
 
 5. Add the activate command to your .bashrc (Optional). This step ensured that every time you open a new shell you will be using your own python environment. Also, with that you can avoid the long absolute paths to the _conda_ and _source_ commands. 
 
 ```
-$ echo -e "source /data/reddylab/software/miniconda2/bin/activate YOURNAME" >> $HOME/.bashrc
+$ echo -e "source /data/reddylab/software/miniconda3/bin/activate YOURNAME" >> $HOME/.bashrc
 ```
 
    You can create and have multiple environments.Although you should only be able to modify your own environments, you can use other environments.

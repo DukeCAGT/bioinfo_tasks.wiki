@@ -28,7 +28,7 @@ _(If you cannot log on to hardac-login.genome.duke.edu, please contact gcb-help@
 
     `scp [from] [to]`
 
-#### Transfer file into HARDAC
+#### Transfer files into HARDAC
 
 * To push a single file from your local system to HARDAC: 
 _(Assuming the example netid abc123 and **myFile.txt** is transferred from **/Users/abc123/Documents** folder in local to **myFolder** in **reddylab**, following is to be run on your **local terminal**)_
@@ -40,7 +40,7 @@ _(Assuming the example netid abc123 and **myFile.txt** is transferred from **/Us
    `scp -r path/to/myDirectory abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder`
 
 
-#### Transfer file from HARDAC to local
+#### Transfer files from HARDAC to local
 
 * To pull a single file from HARDAC into your local:
 _(Assuming the example netid abc123 and **myFile.txt** is transferred from **myFolder** in **reddylab** to **/Users/abc123/Documents** folder in your local system, following is to be run on your **HARDAC terminal**)_
@@ -54,4 +54,30 @@ _(This will transfer the file into the current working directory in your local m
   
     `scp -r abc123@hardac-xfer.genome.duke.edu:/data/reddylab/myFolder /Users/abc123/Documents`
 
+### HARDAC Modules
 
+Global software installation isn't a good solution for users because users often need different dependencies and to pin the dependency versions. "Environment Modules" helps solve this problem.
+
+Environment Modules
+
+- Already on HARDAC cluster
+- Must be activated to use
+- Only higher profile software provided
+- no per-user licensed software
+
+`module` does not work on login node, only on worker nodes -- don't run jobs on login! 
+
+Use `module` command to manage modules:  
+`module avail` - list all modules  
+`module avail [term]` - search for modules with term  
+`module load [module]` - activate a module  
+`module unload [module]` - deactivate a module  
+`module purge` - deactivate all currently active modules  
+
+#### R
+
+To create and use new libraries for R 
+1.  create a new directory in your lab's /data directory, like
+`mkdir /data/reddylab/env/r_libs` . 
+2. load up the R module: `module load R/3.6.1-gcb03`. 
+3. export the new directory to the R_LIBS_USER environment var: `export R_LIBS_USER=/data/reddylab/env/r_libs:$R_LIBS_USER`

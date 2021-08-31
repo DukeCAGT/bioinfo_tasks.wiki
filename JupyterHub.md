@@ -23,7 +23,7 @@ By default, the only available kernel in JupyterHub notebooks is a GCB managed P
 
 $ source /data/reddylab/software/miniconda2/bin/activate revathy
 (revathy) $ conda install ipykernel # or pip intstall ipykernel
-(revathy) $ conda -m ipykernel install --user --name python2-revathy --display-name "Python2 (revathy)"
+(revathy) $ python -m ipykernel install --user --name python2-revathy --display-name "Python2 (revathy)"
 
 ```
 

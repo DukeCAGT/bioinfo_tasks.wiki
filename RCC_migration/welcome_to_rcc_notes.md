@@ -2,7 +2,7 @@
 The new computing solution powered by the SoM. This is a list of things you might find helpful while you transition to the new system. 
 
 ## General RCC "gotchas"
-- Use `ssh <NetID>rcc-login` to connect to the cluster (VPN-ed or wired)
+- Use `ssh <NetID>@rcc-login` to connect to the cluster (VPN-ed or wired)
 - In RCC `--account`s are required to run jobs (the SLURM scheduler will not accept your `srun` or `sbatch` commands). Use `reddylab` unless you have a good reason.
 - User groups are defined and managed on [Grouper](https://groups.oit.duke.edu/grouper), and they have *terribly long* Unix group names. On the flip side, it should be possible and easier to manage groups with members from several labs   
 

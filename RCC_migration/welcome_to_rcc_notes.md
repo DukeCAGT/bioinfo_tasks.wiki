@@ -5,7 +5,7 @@ The new computing solution powered by the SoM. This is a list of things you migh
 - Request for OASIS help using [ServiceNow](https://duke.service-now.com/sp?id=sc_cat_item&sys_id=5abcacde1b2c0910d08e433fbd4bcbee). Use the link provided or search for "OASIS Computing".
 - Use `ssh <NetID>@rcc-login` to connect to the cluster (VPN-ed or wired)
 - In RCC `--account`s are required to run jobs (the SLURM scheduler will not accept your `srun` or `sbatch` commands). Use `reddylab` unless you have a good reason.
-- User groups are defined and managed on [Grouper](https://groups.oit.duke.edu/grouper), and they have *terribly long* Unix group names. On the flip side, it should be possible and easier to manage groups with members from several labs   
+- User groups are defined and managed on [Grouper](https://groups.oit.duke.edu/grouper), and they have *terribly long* Unix group names.    
 
 ## Jupyter notebooks: from JupyterHub to Open OnDemand
 The new cluster provides access via jupyter notebooks powered by OpenOnDemand. You can access the portal here (requires VPN): https://rcc-ondemand.dhe.duke.edu/ 

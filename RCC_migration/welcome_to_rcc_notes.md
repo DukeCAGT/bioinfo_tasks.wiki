@@ -26,6 +26,7 @@ $ mamba activate /data/reddylab/Alex/software/miniforge3/envs/keith_encode
  - **R**: in the R terminal, run the following (from [here](https://github.com/IRkernel/IRkernel)):
  ```sh
  $ R
+ > install.packages('IRkernel') # if not already installed
  > IRkernel::installspec(name = 'irKeithEncode', displayname = 'R (keith_encode)')
  ``` 
  - **python**: in the command line, run this (full documentation [here](https://ipython.readthedocs.io/en/latest/install/kernel_install.html)):

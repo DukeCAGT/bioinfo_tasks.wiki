@@ -1,7 +1,6 @@
 #### Set-up tasks
 
 * [Set-up VPN](https://github.com/DukeCAGT/bioinfo_tasks/wiki/VPN)
-* [Using HARDAC](https://github.com/DukeCAGT/bioinfo_tasks/wiki/Using-HARDAC)
 * [Set up Conda environment](https://github.com/DukeCAGT/Wiki/wiki/Conda-Environment)
 * [Set up and usage of JupyterHub](https://github.com/DukeCAGT/bioinfo_tasks/wiki/JupyterHub)
 * [Trackhub server](https://github.com/DukeCAGT/bioinfo_tasks/wiki/Trackhub-server)

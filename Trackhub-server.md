@@ -1,26 +1,17 @@
-### How to use GCB UCSC trackhub server
+### How to use UCSC trackhub server
 
-The trackhub server was created by GCB in Spring 2016 for hosting UCSC genome browser tracks and IGV tracks. It is available at _trackhun.genome.duke.edu_.
+There is a trackhub server to host UCSC genome browser tracks and IGV tracks. It is available at _trackhub-01.oit.duke.edu_.
 
-* First navigate to HARDAC login node and then the transfer node using the following commands (assuming abc123 is your netID):
+* It is accessible within the DHTS VPN network:
+```sh
+$ ssh <NET_ID>@trackhub-01.oit.duke.edu
+```
 
-    ```
-    ssh abc123@hardac-login.genome.duke.edu
-    ssh abc123@hardac-xfer.genome.duke.edu
-     ```
+*  You can navigate to your lab space using `cd /nfs/trackhub/reddylab/` and create a new directory (myDirectory) for transferring files to be visualized in UCSC or IGV.
 
-* Once logged in to the transfer node in HARDAC, you can ssh into the trackhub server using the command: 
+* To upload files to the server, you can transfer the required files to the trackhub server node by:
 
-    `ssh abc123@trackhub.genome.duke.edu`
-
-*  You can navigate to your labspace using `cd /nfs/trackhub/reddylab/` and create a new directory (myDirectory) for transferring files to be visualized in UCSC or IGV.
-
-* To upload files to the server, first exit the trackhub server and log onto hardac-xfer. from there, you can transfer the required files to the trackhub server node by:
-
-    ` scp myFile.bw abc123@trackhub.genome.duke.edu:/nfs/trackhub/reddylab/myDirectory `
-
-* The uploaded data will be accessible/loadable to UCSC here: http://trackhub.genome.duke.edu/reddylab/myDirectory/myFile.bw
-
-* If you are not able to access it, you should ssh back to the trackhub server via hardac-xfer and change permissions: 
-
-     `chmod o+rx -R myDirectory/`
+```sh
+$ scp myFile.bw abc123@trackhub-01.oit.duke.edu:/nfs/trackhub/reddylab/myDirectory `
+```
+* The uploaded data will be accessible/loadable to UCSC here: http://trackhub-01.oit.duke.edu/reddylab/myDirectory/myFile.bw

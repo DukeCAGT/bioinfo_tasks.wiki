@@ -1,12 +1,13 @@
-[Slurm](https://slurm.schedmd.com) is a "workload manager" that schedules and runs everyone's batch jobs on the HARDAC and DCC clusters. It also manages resources usage of those jobs.
+[SLURM](https://slurm.schedmd.com) is a "workload manager" that schedules and runs everyone's batch jobs on the RCC and DCC clusters. It also manages resources usage of those jobs.
 
-We interact with Slurm in a variety of ways. Full documentation for each command can be found at [the slurm website](https://slurm.schedmd.com/man_index.html). Slurm also provides a helpful [cheat sheet](https://slurm.schedmd.com/pdfs/summary.pdf).
+We interact with SLURM in a variety of ways. Full documentation for each command can be found at [the SLURM website](https://slurm.schedmd.com/man_index.html). SLURM also provides a helpful [cheat sheet](https://slurm.schedmd.com/pdfs/summary.pdf).
 
 ## Foreground commands
 
-Run foreground and interactive commands with [`srun`](https://slurm.schedmd.com/srun.html)  
-`-p` selects the Slurm partition ("all", "interactive") to run the job on.  
-`--pty` runs the job in pseudo-terminal.  
+Run foreground and interactive commands with [`srun`](https://slurm.schedmd.com/srun.html):
+- `--account` specify the SLURM account associated with a job  
+- `-p` selects the Slurm partition ("compute", "gpu") to run the job on.  
+- `--pty` runs the job in pseudo-terminal.  
 
 Jobs are charged per-lab. To change which lab is charged for a job, run `run` with the `--account=[lab name]` option.
 
@@ -14,10 +15,10 @@ Examples:
 `srun hostname`  
 runs the `hostname` command on any node in the default partition
 
-`srun -p all hostname`  
+`srun --account=reddylab -p compute hostname`  
 runs the `hostname` command on any node in the all partition
 
-`srun -p interactive --pty bash`  
+`srun --account=reddylab -p interactive --pty bash`  
 runs `bash` in a pseudo-terminal on a node in the special interactive partition. This is useful for developing and debugging scripts.
 
 ## Background commands
@@ -30,14 +31,6 @@ Jobs are charged per-lab. To change which lab is charged for a job, run `run` wi
 
 Check the status of job with [`squeue -u [netid]`](https://slurm.schedmd.com/squeue.html).
 
-When a job is finished it will be in accounting list. Check with [`sacct`](https://slurm.schedmd.com/sacct.html).
-
-`sacct` example:
-`sacct -o JobName,State,MaxRSS,ReqMem,Elapsed`  
-This shows how much memory the job used and how much was requested.
-
-You can use the output of `sacct` to fine-tune scripts used with `sbatch`.
-
 Cancel jobs with [`scancel`](https://slurm.schedmd.com/scancel.html).
 
 `scancel [jobid]`
@@ -45,6 +38,34 @@ cancels a particular job
 
 `scancel -u [netid]`
 cancels all jobs for user netid, including interactive jobs
+
+## Job inspection
+When a job is finished it will be in accounting list. Check with [`sacct`](https://slurm.schedmd.com/sacct.html).
+
+`sacct` example:
+`sacct -o JobName,State,MaxRSS,ReqMem,Elapsed`  
+This shows how much memory the job used (`MaxRSS`) and how much was requested (`ReqMem`). You can use the output of `sacct` to fine-tune scripts used with `sbatch`.
+
+`seff` gives you a few efficiency statistics associated with a job (better suited to be run on COMPLETED jobs)
+```sh
+$ seff <SLURM_JOB_ID>
+```
+
+Example:
+```sh
+$ seff 121291
+Job ID: 121291
+Cluster: slurm
+User/Group: aeb84/domain users
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 8
+CPU Utilized: 1-02:49:47
+CPU Efficiency: 97.83% of 1-03:25:28 core-walltime
+Job Wall-clock time: 03:25:41
+Memory Utilized: 223.91 GB
+Memory Efficiency: 24.12% of 928.16 GB
+```
 
 ## Slurm Cluster Information
 

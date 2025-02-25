@@ -12,6 +12,6 @@ $ ssh <NET_ID>@trackhub-01.oit.duke.edu
 * To upload files to the server, you can transfer the required files to the trackhub server node by:
 
 ```sh
-$ scp myFile.bw abc123@trackhub-01.oit.duke.edu:/nfs/trackhub/reddylab/myDirectory `
+$ scp myFile.bw abc123@trackhub-01.oit.duke.edu:/nfs/trackhub/reddylab/myDirectory
 ```
 * The uploaded data will be accessible/loadable to UCSC here: http://trackhub-01.oit.duke.edu/reddylab/myDirectory/myFile.bw

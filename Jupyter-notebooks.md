@@ -1,24 +1,24 @@
-### How to access Jupyterhub
+### How to access Jupyter notebooks
 
-* GCB has installed and made available a [jupyterhub](https://jupyter.org/hub) server to facilitate the usage of Jupyter notebooks in HARDAC. You will need access to HARDAC to access Jupyterhub
+* Jupyter notebooks are provided by an [Open OnDemand](https://rcc-ondemand.dhe.duke.edu) server, which allows users to configure and adjust the requested resources associated with the job (e.g. configure with conda/mamba environment to use, the working directory, how much RAM and CPUs allocated, or for how long to run the job).     
 
-* Use your netID and password to log in: https://jupyterhub.genome.duke.edu (make sure you are connected to the DUHS VPN).
+* Use your netID and password to log in: https://rcc-ondemand.dhe.duke.edu/ (make sure you are connected to the DUHS VPN).
 
-* If you are logging in to Jupyterhub for the first time, it is necessary to symlink the lab directory to a folder in your home directory in HARDAC for it to appear in Jupyterhub folders. This can be done using the command:
+* If you don't specify an alternative working directory, by default you will see the contents of your $HOME folder. You might want to `symlink` other folders in order to access them using the notebook interface:
   
      `ln -s /data/reddylab reddylab_data` 
 
-* The above step ensures that all directories in **_/data/reddylab/_** are available in the **_reddylab_data_** folder in Jupyterhub
+* The above step ensures that all directories in **_/data/reddylab/_** are available in the **_reddylab_data_** folder in Jupyter
 
 ### IPython Kernels
 
-By default, the only available kernel in JupyterHub notebooks is a GCB managed Python3. It is possible to install your own kernels with the packages and modules that fits each user's need (eg., Python2 conda environment or R kernel).  
+By default, the only available kernel in Jupyter notebooks is a read-only Python3. It is possible to install your own kernels with the packages and modules that fits each user's need (e.g., different versions of Python3 miniforge3 environment or R kernel).  
 
 #### How to install python kernel from a conda environment
 
-* It is necessary to have a conda environment of your own to start with installing IPython kernels. If not, please refer to [Conda-Python environments Wiki](https://github.com/DukeCAGT/bioinfo_tasks/wiki/Conda-Environment) page. This is one recommended way of managing your Python environment. 
+* It is necessary to have a conda environment of your own to start with installing IPython kernels. If not, please refer to [Conda-Python environments Wiki](https://github.com/DukeCAGT/bioinfo_tasks/wiki/welcome_to_rcc_notes) page. This is one recommended way of managing your Python environment. 
 
-* Now, assuming you have a conda environment named **revathy** with Python2 and all the packages needed are available with this conda environment, below given is the way to make the kernel available in JupyterHub:
+* Now, assuming you have a conda environment named **revathy** with Python2 and all the packages needed are available with this conda environment, below given is the way to make the kernel available in Jupyter:
 ```
 
 $ source /data/reddylab/software/miniconda2/bin/activate revathy
